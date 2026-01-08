@@ -1,0 +1,85 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# 环境
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 模型和数据
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.npy
+*.npz
+
+# 日志
+*.log
+logs/
+tensorboard/
+
+# 实验结果
+experiments/*/
+!experiments/.gitkeep
+
+# 旧目录(已废弃)
+pfno/
+fno/
+models/
+plot/
+
+# 临时文件
+*.svg
+*.html
+*.png
+
+# 数据文件控制
+data/generated_time_series*.csv
+data/*linear*.json
+data/*.png
+data/Sachs/
+!data/causal_adjacency_matrix*.csv
+!data/*config.json
+
+# 数据库
+*.db
+*.sqlite
+
+# OS
+.DS_Store
+Thumbs.db
+
